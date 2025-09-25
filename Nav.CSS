@@ -1,0 +1,47 @@
+/* Nav Bar CSS */
+.Nav_Bar{
+    position: relative;
+    height: 75px;
+    margin: 5px;
+    background-color: #000;
+    border-radius: 50px 0px 50px 0px;
+}
+
+.Nav_Bar ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.Nav_Bar li{
+    display:inline-block;
+    color: rgb(42, 3, 116);
+}
+
+.Nav_Bar a{
+    text-decoration: none;
+}
+
+#Nav_structure{
+    position: relative;
+    align-items: center;
+    text-align: center;
+ 
+}
+
+.nav_item :hover{
+    color: #fff;
+}
+
+.nav_item{
+    position: relative;
+    top: 10px;
+    margin: 15px;
+    margin-left: 20px;
+    color: white;
+    font-size: larger;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: normal;
+    width: auto;
+    height: auto;
+}

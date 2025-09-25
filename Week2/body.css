@@ -1,0 +1,367 @@
+body{
+    background-image: url("Resources/Wallpaper.jpg");
+    position: absolute;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+}
+
+.HeaderWallimg{
+    width: 1291px;
+    height: 400px;
+    z-index: 9;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.Logo{
+    position: relative;
+    width: 300px;
+    height: 200px;
+    border-radius: 70px;
+}
+
+#headerTitle{
+    text-align: left;
+    color: #fff;;
+    width: 500px;
+    position: absolute;
+    top: 100px;
+    left: 50px;
+    font-size: 100px;
+}
+
+.border{
+    width: 1291px;
+    height: 5px;
+    background-color: black;
+    position: relative;
+    top: -10px;
+}
+
+.headerTitle p{
+    border: black;
+    border-style: groove;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'kumbh Sans', sans-serif;
+}
+
+
+
+.MainContent{
+    background-color: rgb(124, 9, 134);
+    max-width: 1300px;
+    height: 2500px;
+    border: 5px;
+    border-radius: 25px;
+    border-style:solid;
+    border-color: black;
+    position: relative;
+    top: -950px;
+    left: 475px;
+}
+
+
+.DropDown{
+    background-color: rgb(124, 9, 134);
+    position: relative;
+    width: 350px;
+    height: -1000px;
+    top: 50px;
+    left: 50px;
+    z-index: 7;
+    border-color: black;
+    border-radius: 15px;
+    border-style: groove;
+    padding: 20px;
+}
+
+.Hlist{
+    color: #000;
+    padding: 5px;
+    margin: 5px;
+    top: 5px;
+}
+
+.list{
+    text-align: left;
+    size: 15px;
+    color: #fff;
+}
+
+.space{
+    margin: 5px;
+    padding: auto;
+}
+
+#text{
+    position: absolute;
+    width: 680px;
+    height: 600px;
+    background-color: rgb(193, 161, 211);
+    top: 450px;
+    left:40px;
+    border-radius: 30px;
+    color: #000;
+    padding: 20px;
+    margin: 5px;
+    text-align: left;
+    text-decoration: wavy;
+}
+
+.img1{
+    position: absolute;
+    top: 700px;
+    left: 760px;
+    width: 500px;
+    height: auto;
+}
+
+.img1 img{
+    width: 500px;
+    height: auto;
+    border: 5px,#000;
+    border-style: solid;
+    border-radius: 20px;
+}
+
+.img1 img:hover{
+    color: #0b80c8;
+    transition: all 0.3s ease;
+}
+
+.Glow:hover{
+    transition: all 0.3s ease;
+    opacity:75%;
+}
+
+#imgURL_img{ 
+    position: absolute;
+    top: 470px;
+    left: 850px;
+    max-width: 300px;
+    height: auto;
+    border-radius: 20px;
+}
+
+#steamHd{
+    position: absolute;
+    top: 640px;
+    left: 875px;
+    width: 250px;
+    height: auto;
+    text-align: center;
+    color: #fff;
+}
+
+#youtubeVid{
+    position: absolute;
+}
+
+#videoFrame{
+    position: absolute;
+    left: 680px;
+    top: 1100px;
+    background-color: #000;
+    border-style: solid;
+    border: 10px, rgb(0, 0, 0);
+    width: 566px;
+    height: 322px;
+}
+
+#GameEngines{
+    background-color: rgb(124, 9, 134);
+    position: absolute;
+    width: 350px;
+    height: 850px;
+    top: 1100px;
+    left: 50px;
+    z-index: 7;
+    border-color: black;
+    border-radius: 15px;
+    border-style: groove;
+    padding: 20px;
+}
+
+#GE{
+    padding: auto;
+    margin: 10px;
+    text-align: center;
+}
+#GE_text{
+    padding: auto;
+    margin: 20px;
+    text-align: left;
+    text-decoration: wavy;
+    font-size: medium;
+}
+
+#Download{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 300px;
+    height: 300px;
+    color: #000;
+    text-align: center;
+}
+
+#GameEh1{
+    position: relative;
+    color: #fff;
+    margin: 10px;
+    left: 50px;
+}
+
+#GameEh2{
+    position: relative;
+    color: #fff;
+    margin-top: 15px;
+    left: 5px;
+}
+
+.Engine_img{
+    margin-top: 20px;
+    width: 300px;
+    height: auto;
+    border-radius: 20px;
+}
+
+#Text_container1{
+    position: absolute;
+    width: 600px;
+    height: 620px;
+    top: 1100px;
+    left: 40px;
+    background-color: rgb(193, 161, 211);
+    border-radius: 30px;
+    border: 5px,black;
+    color: #000;
+    padding: 20px;
+    margin: 5px;
+}
+
+#img2 img{
+    position: absolute;
+    top:1475px;
+    left: 720px;
+    width: 500px;
+    height: auto;
+    border-radius: 20px;
+    border: 5px,#000;
+    border-style: solid;
+    border-radius: 20px;
+}
+
+#img2 img:hover{
+    color: #0b80c8;
+    transition: all 0.3s ease;
+}
+
+#Ph1{
+    position: absolute;
+    top: 2150px;
+    left: 50px;
+    width: 600px;
+    height: auto;
+    border-radius: 20px;
+}
+
+#Ph1 :hover{
+    color: #0b80c8;
+    transition: all 0.3s ease;
+}
+
+#Ph2{
+    position: absolute;
+    top: 1775px;
+    left: 50px;
+    width: 600px;
+    height: auto;
+    border-radius: 20px;
+}
+
+#Ph2 img:hover{
+    color: #0b80c8;
+    transition: all 0.3s ease;
+}
+
+.size{
+    max-width: 600px;
+    height: auto;
+    position: absolute;
+    border-radius: 20px;
+    border: 5px,#000;
+    border-style: solid;
+    border-radius: 20px;
+}
+
+#engineGlow :hover{
+    transition: all 0.3s ease;
+    opacity: 75%;
+    background-color: #0b80c8;
+}
+
+#Text_container2{
+    position: absolute;
+    width: 550px;
+    height: 675px;
+    top: 1775px;
+    left: 700px;
+    background-color: rgb(193, 161, 211);
+    border-radius: 30px;
+    border: 5px,black; 
+    color: #000;
+    padding: 20px;
+    margin: 5px;
+}
+
+#Footer{
+    position: absolute;
+    width: 350px;
+    height: 450px;
+    top: 2000px;
+    left: 50px;
+    background-color: rgb(124, 9, 134);
+    z-index: 7;
+    border-color: black;
+    border-radius: 15px;
+    border-style: groove;
+    padding: 20px;
+}
+
+#FooterH{
+    position: relative;
+    top: 25px;
+    color: #fff;
+    padding: 10px;
+    margin: 5px;
+}
+#h1{
+    color: #000;
+    padding: 10px;
+    margin: 5px;
+}
+
+#textS{
+    display: flex;
+    width: 800px;
+    margin: 15px;
+}
+
+#S1{
+    width: 300px;
+    height: auto;
+}
+
+.StructureT{
+    width: 300px;
+    height: auto;
+    padding: 10px;
+}

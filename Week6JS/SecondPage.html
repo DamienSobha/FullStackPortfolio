@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secondary Page</title>
+    <script src ="Main.JS"></script>
+    <style>
+
+        body{
+            background-image:url(Resources/HeaderImg.jpg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: 100% 100% ;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        #CoinFlipContainer{
+            position: relative;
+            background-color: #000;
+            align-items: center;
+            align-self: center;
+            text-align: center;
+            height: 575px;
+            border-radius: 25px;
+            padding: 10px;
+            margin: auto;
+            margin-top: 40px;
+            opacity: 80%;
+            max-width: 600px;
+            color: #fff;
+        }
+
+        #Flip{
+            position: relative;
+            width: 200px;
+            height: 50px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            border-color: #fff;
+            border-radius: 25px;
+            top: 40px;
+        }
+
+        #Flip:hover{
+            background-color: rgb(154, 26, 204);
+        }
+
+        
+
+        #CoinFlipContainer img{
+            position: relative;
+            max-width: 280px;
+            height: auto;
+            padding: 5px;
+        }
+
+        #coin_flip{
+            max-width: 300px;
+            height: auto;
+        }
+    
+        button{
+            font-size: larger;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+    </style>
+    
+</head>
+<body>
+    <nav class="Nav_Bar">
+        <div id = "Nav_Container">
+            <!-- Links-->
+            <ul id="Nav_structure">
+
+                <li class="nav_item">
+                    <a class="nav-link" href="FirstPage.html">First Page</a>
+                </li>
+                <li class="nav_item">
+                    <a class="nav-link" href="SecondPage.html">Second Page</a>
+                </li>
+                <li class="nav_item">
+                    <a class="nav-link" href="ThirdPage.html">Third Page</a>
+                </li>
+                
+            </ul>
+        </div>
+    </nav>
+    
+    <div id="CoinFlipContainer">
+
+        <h1>Flip A Coin</h1>
+        <div id ="imgContainer">
+            <img src="Resources/tails.jpg" id ="coin_flip">
+        </div>
+        
+
+        <button onclick="FlipCoin();" id = "Flip">Toss a Coin</button>
+        
+    </div>
+</body>
+</html>

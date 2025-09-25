@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index page</title>
+    <script src ="Main.JS"></script>
+
+    <style>
+        /* Main Body CSS */
+        body{
+            background-image:url(Resources/HeaderImg.jpg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: 100% 100% ;
+        }
+
+        #CalculatorContainer{
+            color: white;
+            background-color: black;
+            padding: 20px;
+            margin-top: 10px;
+            margin: auto;
+            align-items: center;
+            text-align: center;
+            height: 800px;
+            opacity: 90%;
+            max-width: 600px;
+            border-radius: 25px;
+        }
+        
+        #Submit{
+            background-color: White;
+            height: 30px;
+            width: 150px;
+            font-size: large;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            border-radius: 20px;
+            position: relative;
+            top: 175px;
+            left:-30px;
+        }
+        #Submit:hover{
+            background-color: rgb(42, 3, 116);
+        }
+        
+        .TextBox{
+            width: 75px;
+            height: 25px;
+        }
+
+        #txtNo1{
+            border: 1px;
+            position: relative;
+            top: 105px;
+            left: -75px;
+        }
+        #txtNo2{
+            border: 1px;
+            position: relative;
+            top: 45px;
+            left: 175px;
+        }
+
+        #Sym{
+            position: relative;
+            top: 75px;
+            left: 12px;
+            width: 50px;
+            height: 30px;
+        }
+
+        #Result{
+            border: 5px white;
+            background-color: white;
+            color: #000;
+            height: 50px;
+            width: 250px;
+            left: 10px;
+            top: 250px;
+            position: relative;
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="Nav_Bar">
+        <div id = "Nav_Container">
+            <!-- Links-->
+            <ul id="Nav_structure">
+
+                <li class="nav_item">
+                    <a class="nav-link" href="FirstPage.html">First Page</a>
+                </li>
+                <li class="nav_item">
+                    <a class="nav-link" href="SecondPage.html">Second Page</a>
+                </li>
+                <li class="nav_item">
+                    <a class="nav-link" href="ThirdPage.html">Third Page</a>
+                </li>
+                
+            </ul>
+        </div>
+    </nav>
+
+    <div id ="CalculatorContainer">
+        <h1>
+            Simple Math Calculator
+        </h1>
+        <input type="number" id ="txtNo1" class="TextBox">
+
+        <div id="symbolContainer">
+            <select Symbols="Operation" id="Sym">
+            <option value="Addition">+</option>
+            <option value="Substraction">-</option>
+            <option value="Multiplication">*</option>
+            <option value="Division">/</option>
+          </select>
+        </div>
+        
+        <input type="number" id ="txtNo2" class="TextBox">
+        
+        <button onclick="Calculate();" id = "Submit">Submit</button>
+
+        <div id ="ResultContainer">
+           <input type="text" id="Result"><br>
+        </div>
+
+    </div>
+
+</body>
+</html>

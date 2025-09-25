@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Third Page</title>
+    <script src ="Main.JS"></script>
+
+    <style>
+        body{
+            background-image:url(Resources/HeaderImg.jpg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: 100% 100% ;
+        }
+
+        #FormContainer{
+            background-color: #000;
+            position: relative;
+            height: 780px;
+            color: white;
+            padding: 20px;
+            margin-top: 10px;
+            margin: auto;
+            opacity: 90%;
+            max-width: 800px;
+            border-radius: 25px;
+            align-items: center;
+            text-align: center;
+        }
+        
+        #FormContainer ul{
+            list-style: none;
+            max-width: 350px;
+            margin: auto;
+            padding: auto;
+            position: relative;
+            left: -40px;
+        }
+
+        #FormContainer li{
+            list-style: none;
+            padding: none;
+            margin: 30px;
+        }
+
+        .TextBox{
+            text-align: center;
+            position: relative;
+            width: 300px;
+            max-width: 300px;
+            height: auto;
+            padding: 5px;
+            margin: 10px;
+            border-radius: 20px;
+        }
+
+        #Submit{
+            background-color: White;
+            height: 50px;
+            width: 200px;
+            font-size: large;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            border-radius: 20px;
+            position: relative;
+            top: 25px;
+           
+        }
+        #Submit:hover{
+            background-color: rgb(42, 3, 116);
+        }
+
+        #Sym{
+            margin-left: 10px;
+            width: 125px;
+            height: 30px;
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        .container{
+            width: 100px;
+            height: 100vh;
+            background: #3c5077;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .popup{
+            width: 300px;
+            height: auto;
+            background: #fff;
+            border-radius: 15px;
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.1);
+            visibility: hidden;
+            text-align: center;
+            padding: 0 30px 30px; 
+            color: #333;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            transition: transform 0.4s, top 0.4s;
+        }
+
+        .popup img{
+            max-width: 200px;
+        }
+
+        .popup button{
+            width: 100%;
+            margin-top: 50px;
+            padding: 10px 0;
+            background: #6fd649;
+            color: #fff;
+            border: 0;
+            outline:none;
+            font-size: 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 5px 5px rgba(0,0,0,0.2);
+        }
+
+        .open_popup{
+            visibility: visible;
+            top: 50%;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        
+
+    </style>
+</head>
+<body>
+    <nav class="Nav_Bar">
+        <div id = "Nav_Container">
+            <!-- Links-->
+            <ul id="Nav_structure">
+
+                <li class="nav_item">
+                    <a class="nav-link" href="FirstPage.html">First Page</a>
+                </li>
+                <li class="nav_item">
+                    <a class="nav-link" href="SecondPage.html">Second Page</a>
+                </li>
+                <li class="nav_item">
+                    <a class="nav-link" href="ThirdPage.html">Third Page</a>
+                </li>
+                
+            </ul>
+        </div>
+    </nav>
+    
+    <div id ="FormContainer">
+
+        <h1>Fill in the form</h1>
+
+        <ul>
+            <li> Enter your Name<input type="text" id ="Name" class="TextBox"></li>
+            <li>Enter your Surname<input type="text" id ="Surname" class="TextBox"></li>
+            <li>Enter your Email<input type="text" id ="Email" class="TextBox"></li>
+            <li>Enter your Age<input type="number" id ="Age" class="TextBox"></li>
+            <li>Enter your Gender
+            <select Symbols="Operation" id="Gend">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select></li>
+        </ul>
+
+        <button onclick="openPopup();" id = "Submit">Submit</button>
+
+    </div>
+
+    <div class= "popup" id = "popup">
+        <img src ="Resources/tick.avif">
+        <h2>Thank You!</h2>
+        <P>Well done, a member of our team will get back to you.</P>
+        <button type="button" onclick="closePopUp();">OK</button>
+    </div>
+</body>
+</html>
